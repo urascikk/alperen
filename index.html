@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alperen Karaca | Portfolyo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-200">
+
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter text-white uppercase">AK <span class="text-blue-500">.</span></span>
+            <div class="space-x-8 hidden md:block">
+                <a href="#home" class="hover:text-blue-400 transition">Ana Sayfa</a>
+                <a href="#about" class="hover:text-blue-400 transition">Hakkımda</a>
+                <a href="#skills" class="hover:text-blue-400 transition">Yetenekler</a>
+                <a href="#contact" class="hover:text-blue-400 transition font-semibold text-blue-500">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="h-screen flex items-center justify-center pt-20 px-6">
+        <div class="text-center">
+            <h2 class="text-blue-500 font-semibold tracking-widest uppercase mb-4">Merhaba, Ben</h2>
+            <h1 class="text-6xl md:text-8xl font-extrabold text-white mb-6 tracking-tight">
+                Alperen <span class="gradient-text">Karaca</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                Borsa İstanbul Teknik Anadolu Meslek Lisesi'nde <span class="text-slate-200 font-medium">Bilişim Teknolojileri</span> öğrencisiyim. Geleceğin dijital dünyasını inşa ediyorum.
+            </p>
+            <div class="mt-10 flex flex-wrap justify-center gap-4">
+                <a href="#about" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold transition duration-300 transform hover:scale-105">Hakkımda Daha Fazlası</a>
+                <a href="#contact" class="border border-slate-700 hover:bg-slate-800 px-8 py-4 rounded-full font-bold transition duration-300">Bana Ulaş</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-slate-800/30">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl font-bold text-white">Hakkımda</h3>
+                <div class="h-1 w-20 bg-blue-500 mx-auto mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-lg leading-relaxed text-slate-300">
+                        16 yaşındayım ve teknolojiye olan tutkumla bilişim dünyasında kendimi geliştiriyorum. Eğitim hayatıma devam ettiğim <span class="text-blue-400">Borsa İstanbul Teknik Anadolu Meslek Lisesi</span>, bana yazılımın ve sistemlerin temellerini profesyonel bir şekilde öğretiyor.
+                    </p>
+                    <p class="text-lg leading-relaxed text-slate-300">
+                        Sadece kod yazmayı değil, problemlere yaratıcı çözümler üretmeyi ve her gün yeni bir şeyler öğrenmeyi hedefliyorum.
+                    </p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 shadow-2xl">
+                    <ul class="space-y-4">
+                        <li class="flex justify-between border-b border-slate-700 pb-2"><span class="text-slate-500">Yaş:</span> 16</li>
+                        <li class="flex justify-between border-b border-slate-700 pb-2"><span class="text-slate-500">Eğitim:</span> Bilişim Teknolojileri</li>
+                        <li class="flex justify-between border-b border-slate-700 pb-2"><span class="text-slate-500">Konum:</span> İstanbul</li>
+                        <li class="flex justify-between"><span class="text-slate-500">Durum:</span> Öğrenci / Geliştirici</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl font-bold text-white">Bilişim Yetkinlikleri</h3>
+                <p class="text-slate-400 mt-4">Lise eğitimim ve kişisel çalışmalarım doğrultusunda odaklandığım alanlar:</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="p-8 bg-slate-800 rounded-3xl border border-slate-700 hover:border-blue-500 transition-all group">
+                    <i class="fa-solid fa-code text-4xl text-blue-500 mb-6 group-hover:scale-110 transition"></i>
+                    <h4 class="text-xl font-bold text-white mb-4">Yazılım Geliştirme</h4>
+                    <p class="text-slate-400">Algoritma kurma ve temel programlama dilleri üzerine yoğunlaşıyorum.</p>
+                </div>
+                <div class="p-8 bg-slate-800 rounded-3xl border border-slate-700 hover:border-purple-500 transition-all group">
+                    <i class="fa-solid fa-globe text-4xl text-purple-500 mb-6 group-hover:scale-110 transition"></i>
+                    <h4 class="text-xl font-bold text-white mb-4">Web Tasarımı</h4>
+                    <p class="text-slate-400">HTML5 ve modern CSS yapılarıyla kullanıcı dostu arayüzler tasarlıyorum.</p>
+                </div>
+                <div class="p-8 bg-slate-800 rounded-3xl border border-slate-700 hover:border-green-500 transition-all group">
+                    <i class="fa-solid fa-microchip text-4xl text-green-500 mb-6 group-hover:scale-110 transition"></i>
+                    <h4 class="text-xl font-bold text-white mb-4">Donanım & Sistem</h4>
+                    <p class="text-slate-400">Bilgisayar mimarisi ve ağ yönetimi konularında teknik bilgi sahibiyim.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-blue-600">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h3 class="text-4xl font-bold text-white mb-8">Benimle İletişime Geç</h3>
+            <p class="text-blue-100 text-xl mb-12 italic">"Harika projeler üzerinde çalışmak için her zaman hazırım."</p>
+            <div class="flex justify-center gap-10">
+                <a href="mailto:iletisim@alperenkaraca.com" class="text-white hover:text-slate-200 text-3xl transition transform hover:scale-125"><i class="fa-solid fa-envelope"></i></a>
+                <a href="#" class="text-white hover:text-slate-200 text-3xl transition transform hover:scale-125"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="text-white hover:text-slate-200 text-3xl transition transform hover:scale-125"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-500 border-t border-slate-800">
+        <p>© 2026 Alperen Karaca. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+</body>
+</html>
